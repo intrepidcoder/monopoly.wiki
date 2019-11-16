@@ -2,7 +2,7 @@
 The object of the game is to become the wealthiest player through buying, renting, and trading Property with the intention of bankrupting all opponents.
 
 ## Preparation
-* Each player starts with $ 1500.
+* Each player starts with $1500.
 * The order of play is set at random and can be checked at the top right of the screen.
 * All players initially start with "Go" in the lower right corner.
 <img src="https://i.imgur.com/XpZwHd2.png">
@@ -22,12 +22,11 @@ The object of the game is to become the wealthiest player through buying, rentin
 <img src="https://i.imgur.com/8ISeRVB.png">
 
 * If the player lands on his or her own property, or on property which is owned by another player but currently mortgaged, nothing happens.
-
-* If the player lands on Luxury Tax/Super Tax, he or she must pay the Bank 00 (in some editions of the game, only 5).
-
-* If the player lands on Income Tax he or she must pay the Bank either 00 or 10% of his or her total assets (cash on hand, property, houses and hotels). In some editions of the game, this is a flat rate of 00.
-
+* If the player lands on Luxury Tax/Super Tax, he or she must pay the Bank $100.
+* If the player lands on Income Tax he or she must pay the Bank either $100 or 10% of his or her total assets (cash on hand, property, houses and hotels).
 * If the player lands on a Chance or Community Chest, the player takes a card from the top of the respective pack and performs the instruction given on the card.
+<img src="https://i.imgur.com/pGK7fg9.png" width="40%">
+<img src="https://i.imgur.com/CC9QaYn.png" width="40%">
 
 * If the player lands on the Jail space, he or she is "Just Visiting". No penalty applies.
 
