@@ -1,4 +1,2 @@
 Monopoly Rules
 
-
-`ㅗㅓㅗㅓㅠ`
