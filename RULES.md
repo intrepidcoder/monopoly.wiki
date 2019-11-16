@@ -1,6 +1,4 @@
-<p align="center">
-<img src="https://images-na.ssl-images-amazon.com/images/I/81btrHKgO0L._SL1500_.jpg" width="70%">
-</p>
+<img src="https://images-na.ssl-images-amazon.com/images/I/81btrHKgO0L._SL1500_.jpg" width="80%">
 
 ## Object
 The object of the game is to become the wealthiest player through buying, renting, and trading Property with the intention of bankrupting all opponents.
