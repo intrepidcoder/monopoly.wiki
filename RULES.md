@@ -29,6 +29,8 @@ The object of the game is to become the wealthiest player through buying, rentin
 <img src="https://i.imgur.com/pGK7fg9.png" width="40%">
 
 * If the player lands on the Jail space, he or she is "Just Visiting". No penalty applies.
+<img src="https://i.imgur.com/q7iXM2j.png" width="45%">
+<img src="https://i.imgur.com/RcVcRwI.png">
 
 * If the player lands on the Go to Jail square, he or she must move his token directly to Jail.
 
