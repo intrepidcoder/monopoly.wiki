@@ -14,8 +14,8 @@ The object of the game is to become the wealthiest player through buying, rentin
 <img src="https://i.imgur.com/pVTqXoX.png" width="50%">
 
 * If the player lands on an unowned property, the player may buy it for the price listed on that property's space. If he or she agrees to buy it, he or she pays the Bank the amount shown on the property space and receives the deed for that property. If he or she refuses to buy the property for the amount stated on the deed, the property is auctioned. Bidding may start at any price, and all players may bid. The highest bidder wins the property and pays the Bank the amount bid and receives the property's title deed. Railroads and utilities are also considered properties.
-<img src="https://i.imgur.com/aNePGFd.png" width="50%">
-<img src="https://i.imgur.com/XGo5Pdc.png" width="50%">
+<img src="https://i.imgur.com/aNePGFd.png" width="45%">
+<img src="https://i.imgur.com/XGo5Pdc.png" width="45%">
 
 * If the player lands on an unmortgaged property owned by another player, he or she pays rent to that person, as specified on the property's deed. It is the property owner's responsibility to demand rent, and he or she has until the beginning of the second following player's turn to do so.
 * If the player lands on his or her own property, or on property which is owned by another player but currently mortgaged, nothing happens.
