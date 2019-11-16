@@ -4,7 +4,7 @@ The object of the game is to become the wealthiest player through buying, rentin
 ## Preparation
 * Each player starts with $1500.
 * The order of play is set at random and can be checked at the top right of the screen.
-* All players initially start with "Go" in the lower right corner.
+* All players initially start with "GO" in the lower right corner.
 <img src="https://i.imgur.com/XpZwHd2.png">
 <img src="https://i.imgur.com/dqurFO0.png">
 
@@ -52,6 +52,10 @@ When landing on the square marked "Go to Jail", drawing a card marked "Go to Jai
 When in jail, a player may use a get out of jail free card (either owned, or purchased from another player), or pay the $50 fine or skips one turn. Otherwise, the player can attempt to escape jail by trying to roll doubles - if successful, the player moves the number of squares but doesn't get the extra turn. If the player fails to roll doubles for three turns, he or she must pay the $50 fine and then moves the number shown on the dice or skip one turn.
 
 ## Properties, Rents, and Construction
+<img src="https://i.imgur.com/VpG52ib.png" width="40%">
+<img src="https://i.imgur.com/kc97Mys.png" width="40%">
+<img src="https://i.imgur.com/GvbF3eA.png" width="70%">
+
 * If a player owns a property and places a hotel when another is occupying it, the rent for that hotel is payed if it it before the player rolls the dice
 * If a player lands on property he may buy it at the listed price. If the player refuses to buy it, then the bank sells it at auction to the highest bidder. All players, including the one who chose to not buy it, may bid on the property. Properties are arranged in "color groups" of two or three properties.
 * Once a player owns all properties of a colour group (a monopoly), the rent is now doubled on all unimproved lots of that color group, even if any of the properties are mortgaged to the bank except when a house is bought .
