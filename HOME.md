@@ -1,3 +1,3 @@
-Welcome to the monopoly wiki.
+Welcome to the monopoly wiki!
 
 [Play monopoly](https://www.intrepidcoder.com/projects/monopoly/)
