@@ -1,3 +1,5 @@
+
+***
 This page is the answers about the Frequently Asked Questions
 
 ①[Official Rules FAQs]
@@ -48,3 +50,4 @@ A : Yes. Rent collection continues while you are incarcerated.
 Q : I own all four railroads, but one is mortgaged—how much rent do I collect?
 
 A : On the railroad that is mortgaged, you collect no rent. However, you collect full rent on the other three railroads that are not mortgaged. They are not discounted because one is mortgaged.
+***
