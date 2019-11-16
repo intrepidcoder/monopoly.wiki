@@ -1,3 +1,3 @@
 Welcome to the monopoly wiki.
 
-Play Link: https://www.intrepidcoder.com/projects/monopoly/
+[Play Game](https://www.intrepidcoder.com/projects/monopoly/)
