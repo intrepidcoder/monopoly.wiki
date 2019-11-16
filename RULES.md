@@ -18,7 +18,7 @@ The object of the game is to become the wealthiest player through buying, rentin
 <img src="https://i.imgur.com/XGo5Pdc.png" width="45%">
 
 * If the player lands on an unmortgaged property owned by another player, he or she pays rent to that person, as specified on the property's deed. It is the property owner's responsibility to demand rent, and he or she has until the beginning of the second following player's turn to do so.
-<img src="https://i.imgur.com/jBfphPR.png" width="70%">
+<img src="https://i.imgur.com/jBfphPR.png" width="50%">
 <img src="https://i.imgur.com/8ISeRVB.png">
 
 * If the player lands on his or her own property, or on property which is owned by another player but currently mortgaged, nothing happens.
