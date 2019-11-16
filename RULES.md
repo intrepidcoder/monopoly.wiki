@@ -25,8 +25,8 @@ The object of the game is to become the wealthiest player through buying, rentin
 * If the player lands on Luxury Tax/Super Tax, he or she must pay the Bank $100.
 * If the player lands on Income Tax he or she must pay the Bank either $100 or 10% of his or her total assets (cash on hand, property, houses and hotels).
 * If the player lands on a Chance or Community Chest, the player takes a card from the top of the respective pack and performs the instruction given on the card.
-<img src="https://i.imgur.com/pGK7fg9.png" width="40%">
 <img src="https://i.imgur.com/CC9QaYn.png" width="40%">
+<img src="https://i.imgur.com/pGK7fg9.png" width="40%">
 
 * If the player lands on the Jail space, he or she is "Just Visiting". No penalty applies.
 
