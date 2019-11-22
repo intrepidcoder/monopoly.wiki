@@ -15,7 +15,7 @@ MORE FUNCTIONS & SUGGESTIONS OF FEATURES TO BE ADDED
 
 * BIGGER, LARGER MAP WITH MORE PLAYERS AVAILABLE
 
-     A monopoly game that has 6 players playing, with more tiles can take forever to play, but it could be more fun!   
+     A monopoly game that has more players playing, with more tiles can take forever to play, but it could be more fun!   
 
 * MODE EDITOR
 
