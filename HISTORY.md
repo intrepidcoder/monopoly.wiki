@@ -4,7 +4,7 @@ This page explains the history of 'monopoly'
 
 ①[Who really invented Monopoly?]
 
-1093, Lizzie Magie
+1903, Lizzie Magie
 In 1903, American anti-monopolist 'Lizzie Magie' created a game which she hoped would explain the single tax theory of Henry George. It was intended as an educational tool to illustrate the negative aspects of concentrating land in private monopolies. She took out a patent in 1904. Her game, The Landlord's Game, was self-published, beginning in 1906.
 
 1932, Charles Darrow
